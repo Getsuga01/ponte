@@ -47,12 +47,14 @@ async def crm_session_factory(crm_engine):
 
 
 @pytest.fixture
-def db_session(erp_session_factory):
+async def db_session(erp_session_factory):
     """Provide a database session for ERP tests."""
-    return erp_session_factory
+    async with erp_session_factory() as session:
+        yield session
 
 
 @pytest.fixture
-def crm_db_session(crm_session_factory):
+async def crm_db_session(crm_session_factory):
     """Provide a database session for CRM tests."""
-    return crm_session_factory
+    async with crm_session_factory() as session:
+        yield session

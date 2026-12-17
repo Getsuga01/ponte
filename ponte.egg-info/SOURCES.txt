@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+ponte.egg-info/PKG-INFO
+ponte.egg-info/SOURCES.txt
+ponte.egg-info/dependency_links.txt
+ponte.egg-info/requires.txt
+ponte.egg-info/top_level.txt
+services/crm_sim/__init__.py
+services/crm_sim/main.py
+services/erp_sim/__init__.py
+services/erp_sim/main.py
+services/sync/__init__.py
+services/sync/main.py
+shared/__init__.py
+shared/config.py
+shared/events.py
+tests/test_health.py
